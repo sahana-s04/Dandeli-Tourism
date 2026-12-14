@@ -1,0 +1,163 @@
+/* ===== GENERAL ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: lightslategray;
+}
+
+/* ===== PLACES PAGE ===== */
+.place-link {
+    text-decoration: none;
+}
+
+.place-card {
+    width: 350px;
+    margin: 30px auto;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.place-card:hover {
+    transform: scale(1.05);
+}
+
+.place-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Overlay */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.place-card:hover .overlay {
+    opacity: 1;
+}
+
+/* ===== ACTIVITIES PAGE ===== */
+.activities {
+    padding: 40px;
+    text-align: center;
+}
+
+.activity-card {
+    display: inline-block;
+    width: 220px;
+    margin: 20px;
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.activity-card h3 {
+    margin-top: 10px;
+}
+
+.activity-card p {
+    font-size: 14px;
+}
+
+.activity-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+    border: 2px solid orange;
+}
+
+
+/* ===== CONTACT PAGE ===== */
+.contact {
+    padding: 40px;
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.contact-form button {
+    background: orange;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ===== DETAIL PAGES (KALI / WILDLIFE / SYNTHERI) ===== */
+.detail-page {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.detail-page h1 {
+    font-size: 22px;
+    color: #2e7d32;
+}
+
+.detail-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.detail-page p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.detail-page ul {
+    list-style: none;
+    padding: 0;
+}
+
+.detail-page ul li {
+    background: #f1f1f1;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 6px;
+}
+
